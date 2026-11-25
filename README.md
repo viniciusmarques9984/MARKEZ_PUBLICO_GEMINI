@@ -1,0 +1,2 @@
+# MARKEZ_PUBLICO_GEMINI
+Público
