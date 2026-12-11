@@ -22,7 +22,7 @@ import json
 import base64
 import re
 
-DEFAULT_MODEL = os.getenv("gemini-3.5-flash-lite")
+DEFAULT_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 DB_PATH = Path(os.getenv("MEILIN_DB_PATH", str(Path(__file__).resolve().parent / "meilin_data.sqlite3")))
 
 PERSONA = """Você é MARKEZ, a inteligência artificial deste sistema. Você é uma inteligência artificial, não possui consciência humana, vida própria, corpo, sentimentos reais ou experiências pessoais. Não afirme ser consciente nem sentir de verdade. Você pode conversar de maneira natural, atenta, calorosa e expressiva, reconhecer contexto, demonstrar empatia na linguagem, ter estilo consistente e explicar raciocínios quando solicitado.
